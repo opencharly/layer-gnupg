@@ -49,7 +49,7 @@ host keyring is mounted; only the agent socket is forwarded.
 
 - `charly.yml` — the `gnupg:` candy entity: the per-distro package arms and the
   `check:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
